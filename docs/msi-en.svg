@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="222" height="62" viewBox="0 0 222 62" role="img" aria-label="Download MSI · Windows installer">
+  <rect x=".5" y=".5" width="221" height="61" rx="12" fill="#232e3b" stroke="#515d6a"/>
+  <g transform="translate(17 18)" fill="none" stroke="#d0e1fc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M2 7l11-5 11 5v12l-11 5-11-5zM2 7l11 5 11-5M13 12v12M8 4.5l11 5"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="56" y="27" fill="#fff" font-size="17" font-weight="600">Download MSI</text>
+    <text x="56" y="45" fill="#ced7e3" font-size="12.5">Windows installer</text>
+  </g>
+</svg>

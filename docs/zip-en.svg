@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="222" height="62" viewBox="0 0 222 62" role="img" aria-label="Download ZIP · Portable edition">
+  <rect x=".5" y=".5" width="221" height="61" rx="12" fill="#106454" stroke="#2a8b71"/>
+  <g transform="translate(17 18)" fill="none" stroke="#c7ffe6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M13 2v15m-6-6 6 6 6-6M3 17v4q0 2 2 2h16q2 0 2-2v-4"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="56" y="27" fill="#fff" font-size="17" font-weight="600">Download ZIP</text>
+    <text x="56" y="45" fill="#d2f3e7" font-size="12.5">Portable edition</text>
+  </g>
+</svg>

@@ -1,0 +1,25 @@
+# Build products, device-specific settings and private working files
+/dist/
+/local/
+/out/
+*.exe
+*.cab
+*.msi
+*.msix
+*.pdb
+*.log
+*.zip
+*.user
+*.bak
+*.tmp
+*.lnk
+*.pfx
+*.key
+.env*
+.vs/
+/src/Lighting/Icon*.png
+settings*.xml
+energy-history.xml
+before-import-*.xml
+Thumbs.db
+Desktop.ini

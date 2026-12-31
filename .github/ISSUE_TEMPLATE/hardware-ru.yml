@@ -1,0 +1,71 @@
+name: Совместимость оборудования
+description: Сообщите, как PowerMenu работает с вашим устройством.
+title: '[Совместимость] '
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Один отчёт на устройство и функцию. Укажите модель в заголовке.
+
+        **Отчёт будет публичным.** Не публикуйте серийные номера, имена пользователей, адреса, пути, файлы настроек или полные журналы.
+  - type: dropdown
+    id: component
+    attributes:
+      label: Функция или интеграция
+      options:
+        - Fan Control (экспериментально)
+        - OpenRGB (экспериментально)
+        - GIGABYTE Control Center
+        - Windows Dynamic Lighting / PowerMenu Lighting
+        - Palit ThunderMaster
+        - ID-COOLING
+        - Датчики и мониторинг
+        - Другое
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Производитель и модель устройства
+      description: Для вентиляторов укажите модель платы или контроллера. Для RGB укажите устройство или хаб.
+    validations:
+      required: true
+  - type: dropdown
+    id: result
+    attributes:
+      label: Результат проверки
+      options:
+        - Работает
+        - Работает частично
+        - Не работает
+        - Устройство не обнаружено
+    validations:
+      required: true
+  - type: input
+    id: powermenu
+    attributes:
+      label: Версия PowerMenu и способ установки
+      placeholder: v7.1 ZIP / MSI
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Версия Windows
+      placeholder: Windows 11 24H2
+    validations:
+      required: true
+  - type: input
+    id: utility
+    attributes:
+      label: Программа управления и её версия
+      description: Если используется, укажите версию утилиты или модуля.
+    validations:
+      required: false
+  - type: textarea
+    id: details
+    attributes:
+      label: Что проверили и что произошло?
+      description: Опишите действие и результат на устройстве. При ошибке укажите ожидаемое поведение и текст ошибки без личных данных.
+    validations:
+      required: true

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="374" height="28" viewBox="0 0 374 28" role="img" aria-label="v7.1 · Windows 11 x64 · GPL-3.0-only">
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">
+    <rect width="74" height="28" rx="8" fill="#c6f5df"/>
+    <circle cx="16" cy="14" r="4" fill="#13765b"/>
+    <text x="29" y="19" fill="#07533e">v7.1</text>
+    <rect x="82" width="150" height="28" rx="8" fill="#dbeafe"/>
+    <path d="M96 8h5.5v5.5H96zm7 0h5.5v5.5H103zm-7 7h5.5v5.5H96zm7 0h5.5v5.5H103z" fill="#1358b1"/>
+    <text x="117" y="19" fill="#173f80">Windows 11 x64</text>
+    <rect x="240" width="134" height="28" rx="8" fill="#e9e9f4"/>
+    <path d="M260 9l-5 5 5 5m5-10 5 5-5 5" fill="none" stroke="#575596" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="277" y="19" fill="#393859">GPL-3.0-only</text>
+  </g>
+</svg>

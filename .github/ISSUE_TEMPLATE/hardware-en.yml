@@ -1,0 +1,71 @@
+name: Hardware compatibility
+description: Tell us how PowerMenu works with your hardware.
+title: '[Compatibility] '
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Submit one report per device and feature. Include the model in the title.
+
+        **Reports are public.** Omit serial numbers, usernames, addresses, paths, settings files and full logs.
+  - type: dropdown
+    id: component
+    attributes:
+      label: Feature or integration
+      options:
+        - Fan Control (experimental)
+        - OpenRGB (experimental)
+        - GIGABYTE Control Center
+        - Windows Dynamic Lighting / PowerMenu Lighting
+        - Palit ThunderMaster
+        - ID-COOLING
+        - Sensors and monitoring
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device brand and model
+      description: For fans, name the motherboard or controller. For RGB, name the device or hub.
+    validations:
+      required: true
+  - type: dropdown
+    id: result
+    attributes:
+      label: Result
+      options:
+        - Works
+        - Partly works
+        - Does not work
+        - Device not detected
+    validations:
+      required: true
+  - type: input
+    id: powermenu
+    attributes:
+      label: PowerMenu version and installation type
+      placeholder: v7.1 ZIP / MSI
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: Windows 11 24H2
+    validations:
+      required: true
+  - type: input
+    id: utility
+    attributes:
+      label: Controller software and version
+      description: If applicable, include the utility or module version.
+    validations:
+      required: false
+  - type: textarea
+    id: details
+    attributes:
+      label: What did you test and what happened?
+      description: Describe the action and what you observed on the hardware. For problems, include the expected result and a redacted error message.
+    validations:
+      required: true
