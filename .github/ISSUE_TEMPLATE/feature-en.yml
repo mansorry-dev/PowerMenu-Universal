@@ -1,0 +1,28 @@
+name: Suggest a feature
+description: Tell us which task you want to simplify.
+title: '[Feature] '
+body:
+- type: markdown
+  attributes:
+    value: Check [open issues](https://github.com/mansorry-dev/PowerMenu-Universal/issues) first. Omit personal data, file paths, full logs and settings. Do not post vulnerability details.
+- type: textarea
+  id: problem
+  attributes:
+    label: What are you trying to do?
+    description: What gets in the way and how often?
+  validations:
+    required: true
+- type: textarea
+  id: proposal
+  attributes:
+    label: How should the feature work?
+    description: Give one example of an action and its result.
+  validations:
+    required: true
+- type: textarea
+  id: alternative
+  attributes:
+    label: How do you handle it today?
+    description: Describe any workaround you use.
+  validations:
+    required: false

@@ -1,0 +1,60 @@
+name: Report a bug
+description: Describe how to reproduce a problem in PowerMenu.
+title: '[Bug] '
+body:
+- type: markdown
+  attributes:
+    value: Check [open issues](https://github.com/mansorry-dev/PowerMenu-Universal/issues) first. Omit personal data, file paths, full logs and settings. Do not post vulnerability details.
+- type: input
+  id: version
+  attributes:
+    label: PowerMenu version
+    description: For example, v7.1.
+  validations:
+    required: true
+- type: dropdown
+  id: install
+  attributes:
+    label: Installation method
+    options:
+    - Not sure
+    - Portable ZIP
+    - MSI installer
+    - Built from source
+  validations:
+    required: true
+- type: input
+  id: windows
+  attributes:
+    label: Windows version
+    description: For example, Windows 11 24H2.
+  validations:
+    required: true
+- type: textarea
+  id: steps
+  attributes:
+    label: Steps to reproduce
+    description: Include the initial power mode and each step in order.
+  validations:
+    required: true
+- type: textarea
+  id: expected
+  attributes:
+    label: Expected behavior
+    description: What should have happened?
+  validations:
+    required: true
+- type: textarea
+  id: actual
+  attributes:
+    label: Actual behavior
+    description: What happened? Include any error message after removing private details.
+  validations:
+    required: true
+- type: input
+  id: device
+  attributes:
+    label: Hardware and utilities
+    description: If relevant, include the device model and utility version.
+  validations:
+    required: false

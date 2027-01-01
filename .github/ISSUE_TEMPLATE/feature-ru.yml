@@ -1,0 +1,28 @@
+name: Предложить функцию
+description: Расскажите, какую задачу нужно упростить.
+title: '[Идея] '
+body:
+- type: markdown
+  attributes:
+    value: Сначала проверьте [открытые задачи](https://github.com/mansorry-dev/PowerMenu-Universal/issues). Не указывайте личные данные, пути к файлам, полные журналы и настройки. Не публикуйте сведения об уязвимостях.
+- type: textarea
+  id: problem
+  attributes:
+    label: Какую задачу вы решаете?
+    description: Что сейчас неудобно и как часто это мешает?
+  validations:
+    required: true
+- type: textarea
+  id: proposal
+  attributes:
+    label: Как должна работать функция?
+    description: Опишите действие и результат на одном примере.
+  validations:
+    required: true
+- type: textarea
+  id: alternative
+  attributes:
+    label: Как вы решаете задачу сейчас?
+    description: Если есть обходной способ, опишите его.
+  validations:
+    required: false

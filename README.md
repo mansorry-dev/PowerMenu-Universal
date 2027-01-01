@@ -1,7 +1,7 @@
-<p align="center"><img src="docs/icon.png" width="72" alt="PowerMenu"></p>
-<h1 align="center">PowerMenu Universal</h1>
+<p align="center"><img src="docs/banner.png" width="100%" alt="PowerMenu Universal · Windows 11 x64"></p>
 <p align="center">Режимы питания, охлаждение и подсветка в одном меню Windows.</p>
 <p align="center"><img src="docs/badges.svg" width="374" alt="v7.1 · Windows 11 x64 · GPL-3.0-only"></p>
+<p align="center"><a href="https://github.com/mansorry-dev/PowerMenu-Universal/releases">Загрузки</a>　·　<a href="https://github.com/mansorry-dev/PowerMenu-Universal/stargazers">★ Звёзды</a>　·　<a href="ROADMAP.md">Планы</a>　·　<a href="#обратная-связь">Обратная связь</a></p>
 
 <p align="center">
   <a href="https://github.com/mansorry-dev/PowerMenu-Universal/releases/download/v7.1/PowerMenu-Universal-v7.1.zip"><img src="docs/zip-ru.svg" width="222" alt="Скачать ZIP без установки"></a>
@@ -67,15 +67,15 @@
 
 Схемы питания и таймеры работают независимо от дополнительных контроллеров. Откройте **Настройки → Оборудование → Совместимость** и проверьте возможности своего ПК.
 
-| Функция | Что требуется |
-| --- | --- |
-| Питание и таймеры | Доступные схемы и параметры Windows. Часть настроек может ограничиваться системой или производителем |
-| Датчики | Счётчики Windows, NVIDIA NVML либо доступные данные LibreHardwareMonitor или OpenHardwareMonitor |
-| Общая RGB-зона | Windows Dynamic Lighting и модуль PowerMenu Lighting 1.3 для фонового управления. Возможности цвета и яркости зависят от устройства |
-| Вентиляторы через GCC | Поддерживаемая версия GIGABYTE Control Center на B850M EAGLE WIFI6E ICE и отдельный помощник. Профиль может затрагивать помпу СЖО |
-| Подсветка Palit | ThunderMaster 4.17 и устройство 1569:F330 |
-| Дисплей помпы | ID-COOLING RLCD 1.5. При минимальной яркости возможно слабое свечение |
-| Fan Control и OpenRGB | **Экспериментальные интеграции.** Проверены на тестовых данных. Работа с физическими устройствами пока не подтверждена |
+| Функция | Совместимость | Условия работы |
+| --- | --- | --- |
+| Питание и таймеры | Проверено в Windows 11 | Доступные схемы и параметры Windows. Часть настроек может ограничиваться системой или производителем |
+| Датчики | Зависит от датчиков | Счётчики Windows, NVIDIA NVML либо доступные данные LibreHardwareMonitor или OpenHardwareMonitor |
+| Общая RGB-зона | Зависит от устройства | Windows Dynamic Lighting и модуль PowerMenu Lighting 1.3 для фонового управления. Возможности цвета и яркости зависят от устройства |
+| Вентиляторы через GCC | Проверено на указанной плате | Поддерживаемая версия GIGABYTE Control Center на B850M EAGLE WIFI6E ICE и отдельный помощник. Профиль может затрагивать помпу СЖО |
+| Подсветка Palit | Проверено на указанной модели | ThunderMaster 4.17 и устройство 1569:F330 |
+| Дисплей помпы | Проверена регулировка яркости | ID-COOLING RLCD 1.5. При минимальной яркости возможно слабое свечение |
+| Fan Control и OpenRGB | **Экспериментально** | Проверено на тестовых данных. Работу на физических устройствах ещё предстоит проверить |
 
 **[Сообщить о совместимости оборудования](https://github.com/mansorry-dev/PowerMenu-Universal/issues/new?template=hardware-ru.yml)** · Поделитесь результатом, даже если всё работает. Отчёт будет публичным.
 
@@ -130,6 +130,16 @@
 При выходе выбранная схема питания сохраняется. Перед удалением верните исходную схему в «Доп. настройки → Схема Windows», отключите автозапуск и верните управление устройствами. Помощник GCC удаляется в «Охлаждении». Выйдите через трей. Для переносимой версии удалите распакованную папку, для MSI используйте «Установленные приложения». Пакет PowerMenu Lighting удаляется отдельно.
 
 </details>
+
+## Обратная связь
+
+| Что хотите сделать | Что указать |
+| --- | --- |
+| [Сообщить об ошибке](https://github.com/mansorry-dev/PowerMenu-Universal/issues/new?template=bug-ru.yml) | Шаги, ожидаемый и фактический результат |
+| [Предложить функцию](https://github.com/mansorry-dev/PowerMenu-Universal/issues/new?template=feature-ru.yml) | Задачу и желаемое поведение программы |
+| [Сообщить о совместимости](https://github.com/mansorry-dev/PowerMenu-Universal/issues/new?template=hardware-ru.yml) | Модель устройства и результат проверки |
+
+Загляните в [открытые задачи](https://github.com/mansorry-dev/PowerMenu-Universal/issues) и [планы развития](ROADMAP.md). Не прикладывайте личные данные, полные журналы или файлы настроек. Сведения об уязвимостях не публикуйте в Issues. См. [правила безопасности](SECURITY.md).
 
 ## Разработка и лицензия
 

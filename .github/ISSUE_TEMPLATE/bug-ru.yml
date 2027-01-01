@@ -1,0 +1,60 @@
+name: Сообщить об ошибке
+description: Опишите, как воспроизвести ошибку в PowerMenu.
+title: '[Ошибка] '
+body:
+- type: markdown
+  attributes:
+    value: Сначала проверьте [открытые задачи](https://github.com/mansorry-dev/PowerMenu-Universal/issues). Не указывайте личные данные, пути к файлам, полные журналы и настройки. Не публикуйте сведения об уязвимостях.
+- type: input
+  id: version
+  attributes:
+    label: Версия PowerMenu
+    description: Например, v7.1.
+  validations:
+    required: true
+- type: dropdown
+  id: install
+  attributes:
+    label: Способ установки
+    options:
+    - Не знаю
+    - ZIP без установки
+    - Установщик MSI
+    - Своя сборка
+  validations:
+    required: true
+- type: input
+  id: windows
+  attributes:
+    label: Версия Windows
+    description: Например, Windows 11 24H2.
+  validations:
+    required: true
+- type: textarea
+  id: steps
+  attributes:
+    label: Шаги для повторения
+    description: Укажите исходный режим и действия по порядку.
+  validations:
+    required: true
+- type: textarea
+  id: expected
+  attributes:
+    label: Ожидаемый результат
+    description: Что должно было произойти?
+  validations:
+    required: true
+- type: textarea
+  id: actual
+  attributes:
+    label: Фактический результат
+    description: Что произошло? Если была ошибка, приведите её текст без личных данных.
+  validations:
+    required: true
+- type: input
+  id: device
+  attributes:
+    label: Оборудование и утилиты
+    description: Если это важно, укажите модель и версию утилиты.
+  validations:
+    required: false

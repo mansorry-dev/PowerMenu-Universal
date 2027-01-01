@@ -38,7 +38,9 @@ if($session.Property('AppDir').TrimEnd('\') -ne (Join-Path $env:LOCALAPPDATA 'Pr
 $source=Join-Path $root 'dist\PowerMenu-Universal-v7.1-source.zip'
 $inputs=@(Get-Item -Force -LiteralPath '.gitignore','.gitattributes','LICENSE','NOTICE.md','CHANGELOG.md','README.md','SECURITY.md',
     'tools\package.ps1','installer\build.ps1','src\build.cmd','src\PowerMenu.ico','src\Lighting\AppxManifest.xml','docs\README.txt',
-    '.github\ISSUE_TEMPLATE\hardware-ru.yml','.github\ISSUE_TEMPLATE\hardware-en.yml')
+    'ROADMAP.md','.github\ISSUE_TEMPLATE\hardware-ru.yml','.github\ISSUE_TEMPLATE\hardware-en.yml',
+    '.github\ISSUE_TEMPLATE\bug-ru.yml','.github\ISSUE_TEMPLATE\bug-en.yml',
+    '.github\ISSUE_TEMPLATE\feature-ru.yml','.github\ISSUE_TEMPLATE\feature-en.yml')
 $inputs+=Get-ChildItem -File -LiteralPath 'src','src\Lighting','tests' -Filter '*.cs'
 $inputs+=Get-ChildItem -File -LiteralPath 'docs' | Where-Object {$_.Extension -in '.md','.png','.svg'}
 $zip=[IO.Compression.ZipArchive]::new([IO.File]::Create($source),[IO.Compression.ZipArchiveMode]::Create)

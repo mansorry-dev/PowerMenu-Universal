@@ -1,7 +1,7 @@
-<p align="center"><img src="icon.png" width="72" alt="PowerMenu"></p>
-<h1 align="center">PowerMenu Universal</h1>
+<p align="center"><img src="banner.png" width="100%" alt="PowerMenu Universal · Windows 11 x64"></p>
 <p align="center">Power modes, cooling and lighting in one Windows menu.</p>
 <p align="center"><img src="badges.svg" width="374" alt="v7.1 · Windows 11 x64 · GPL-3.0-only"></p>
+<p align="center"><a href="https://github.com/mansorry-dev/PowerMenu-Universal/releases">Downloads</a>　·　<a href="https://github.com/mansorry-dev/PowerMenu-Universal/stargazers">★ Stars</a>　·　<a href="../ROADMAP.md#english">Roadmap</a>　·　<a href="#feedback">Feedback</a></p>
 
 <p align="center">
   <a href="https://github.com/mansorry-dev/PowerMenu-Universal/releases/download/v7.1/PowerMenu-Universal-v7.1.zip"><img src="zip-en.svg" width="222" alt="Download portable ZIP"></a>
@@ -67,15 +67,15 @@ Screenshots use sample data. Available controls depend on your hardware.
 
 Power plans and timers work independently of optional controllers. Check **Settings → Hardware → Compatibility** on your PC.
 
-| Feature | Requirements |
-| --- | --- |
-| Power and timers | Available Windows plans and settings. Some options depend on system policy or hardware |
-| Sensors | Windows counters, NVIDIA NVML or sensors exposed by LibreHardwareMonitor or OpenHardwareMonitor |
-| Shared RGB zone | Windows Dynamic Lighting and PowerMenu Lighting 1.3 for background control. Color and brightness support varies by device |
-| GCC fan presets | Supported GIGABYTE Control Center build on B850M EAGLE WIFI6E ICE and a separate helper. Presets can affect pump speed |
-| Palit lighting | ThunderMaster 4.17 with device 1569:F330 |
-| Pump display | ID-COOLING RLCD 1.5. The minimum brightness may leave a faint glow |
-| Fan Control and OpenRGB | **Experimental integrations.** Tested with simulated data. Physical hardware support has yet to be verified |
+| Feature | Compatibility | Requirements |
+| --- | --- | --- |
+| Power and timers | Tested on Windows 11 | Available Windows plans and settings. Some options depend on system policy or hardware |
+| Sensors | Sensor dependent | Windows counters, NVIDIA NVML or sensors exposed by LibreHardwareMonitor or OpenHardwareMonitor |
+| Shared RGB zone | Device dependent | Windows Dynamic Lighting and PowerMenu Lighting 1.3 for background control. Color and brightness support varies by device |
+| GCC fan presets | Tested on this board | Supported GIGABYTE Control Center build on B850M EAGLE WIFI6E ICE and a separate helper. Presets can affect pump speed |
+| Palit lighting | Tested on this model | ThunderMaster 4.17 with device 1569:F330 |
+| Pump display | Brightness tested | ID-COOLING RLCD 1.5. The minimum brightness may leave a faint glow |
+| Fan Control and OpenRGB | **Experimental** | Tested with simulated data. Physical hardware support has yet to be verified |
 
 **[Report hardware compatibility](https://github.com/mansorry-dev/PowerMenu-Universal/issues/new?template=hardware-en.yml)** · Reports of working devices are welcome too. Reports are public.
 
@@ -130,6 +130,16 @@ Close open dialogs and select Restart in the tray menu. PowerMenu restarts in th
 Your power plan remains active after exit. Before uninstalling, restore the original plan under Advanced → Windows plan, disable automatic startup and return control to device utilities. Remove the GCC helper in Cooling. Exit PowerMenu from the tray. Delete the extracted portable folder or remove the MSI from Installed apps. Uninstall PowerMenu Lighting separately.
 
 </details>
+
+## Feedback
+
+| What would you like to do? | What to include |
+| --- | --- |
+| [Report a bug](https://github.com/mansorry-dev/PowerMenu-Universal/issues/new?template=bug-en.yml) | Steps, expected behavior and actual result |
+| [Suggest a feature](https://github.com/mansorry-dev/PowerMenu-Universal/issues/new?template=feature-en.yml) | The task and how you want PowerMenu to help |
+| [Report hardware compatibility](https://github.com/mansorry-dev/PowerMenu-Universal/issues/new?template=hardware-en.yml) | Device model and test result |
+
+Check [open issues](https://github.com/mansorry-dev/PowerMenu-Universal/issues) and the [roadmap](../ROADMAP.md#english). Omit personal data, full logs and settings files. Keep vulnerability details out of Issues. See the [security policy](../SECURITY.md).
 
 ## Development and license
 
