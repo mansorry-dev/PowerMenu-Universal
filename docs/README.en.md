@@ -1,7 +1,11 @@
 <p align="center"><img src="banner.png" width="100%" alt="PowerMenu Universal · Windows 11 x64"></p>
 <p align="center">Power modes, cooling and lighting in one Windows menu.</p>
 <p align="center"><img src="badges.svg" width="374" alt="v7.1 · Windows 11 x64 · GPL-3.0-only"></p>
-<p align="center"><a href="https://github.com/mansorry-dev/PowerMenu-Universal/releases">Downloads</a>　·　<a href="https://github.com/mansorry-dev/PowerMenu-Universal/stargazers">★ Stars</a>　·　<a href="../ROADMAP.md#english">Roadmap</a>　·　<a href="#feedback">Feedback</a></p>
+<p align="center">
+  <a href="https://github.com/mansorry-dev/PowerMenu-Universal/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/mansorry-dev/PowerMenu-Universal/total?label=Downloads&amp;labelColor=253542&amp;color=236f98"></a>
+  <a href="https://github.com/mansorry-dev/PowerMenu-Universal/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/mansorry-dev/PowerMenu-Universal?label=Stars&amp;labelColor=253542&amp;color=966100&amp;style=flat"></a>
+</p>
+<p align="center"><a href="../ROADMAP.md#english">Roadmap</a>　·　<a href="#feedback">Feedback</a></p>
 
 <p align="center">
   <a href="https://github.com/mansorry-dev/PowerMenu-Universal/releases/download/v7.1/PowerMenu-Universal-v7.1.zip"><img src="zip-en.svg" width="222" alt="Download portable ZIP"></a>

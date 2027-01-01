@@ -1,7 +1,11 @@
 <p align="center"><img src="docs/banner.png" width="100%" alt="PowerMenu Universal · Windows 11 x64"></p>
 <p align="center">Режимы питания, охлаждение и подсветка в одном меню Windows.</p>
 <p align="center"><img src="docs/badges.svg" width="374" alt="v7.1 · Windows 11 x64 · GPL-3.0-only"></p>
-<p align="center"><a href="https://github.com/mansorry-dev/PowerMenu-Universal/releases">Загрузки</a>　·　<a href="https://github.com/mansorry-dev/PowerMenu-Universal/stargazers">★ Звёзды</a>　·　<a href="ROADMAP.md">Планы</a>　·　<a href="#обратная-связь">Обратная связь</a></p>
+<p align="center">
+  <a href="https://github.com/mansorry-dev/PowerMenu-Universal/releases"><img alt="Скачивания" src="https://img.shields.io/github/downloads/mansorry-dev/PowerMenu-Universal/total?label=%D0%A1%D0%BA%D0%B0%D1%87%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F&amp;labelColor=253542&amp;color=236f98"></a>
+  <a href="https://github.com/mansorry-dev/PowerMenu-Universal/stargazers"><img alt="Звёзды" src="https://img.shields.io/github/stars/mansorry-dev/PowerMenu-Universal?label=%D0%97%D0%B2%D1%91%D0%B7%D0%B4%D1%8B&amp;labelColor=253542&amp;color=966100&amp;style=flat"></a>
+</p>
+<p align="center"><a href="ROADMAP.md">Планы</a>　·　<a href="#обратная-связь">Обратная связь</a></p>
 
 <p align="center">
   <a href="https://github.com/mansorry-dev/PowerMenu-Universal/releases/download/v7.1/PowerMenu-Universal-v7.1.zip"><img src="docs/zip-ru.svg" width="222" alt="Скачать ZIP без установки"></a>
